@@ -1,0 +1,11 @@
+# Ignore Python virtual environments
+Chatbot/Lib/
+Chatbot/Lib/site-packages/
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.env/
+.venv/
+env/
+venv/
